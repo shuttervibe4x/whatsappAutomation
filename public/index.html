@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhatsApp Automation Dashboard</title>
+  <meta name="description"
+    content="WhatsApp bulk message automation using WAHA API — Excel import, QR auth, queue management, real-time tracking." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <style>
+    * {
+      font-family: 'Inter', sans-serif;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0a0f0a;
+      color: #e2e8f0;
+      min-height: 100vh;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+    }
+
+    .glass-green {
+      background: rgba(37, 211, 102, 0.08);
+      border: 1px solid rgba(37, 211, 102, 0.2);
+      backdrop-filter: blur(12px);
+    }
+
+    body {
+      background: radial-gradient(ellipse at 20% 50%, rgba(37, 211, 102, 0.07) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 20%, rgba(18, 140, 126, 0.05) 0%, transparent 50%), #0a0f0a;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #25D366, #128C7E);
+      box-shadow: 0 0 20px rgba(37, 211, 102, 0.3);
+      transition: all 0.3s;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      box-shadow: 0 0 35px rgba(37, 211, 102, 0.5);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .btn-danger {
+      background: linear-gradient(135deg, #ef4444, #b91c1c);
+      box-shadow: 0 0 15px rgba(239, 68, 68, 0.2);
+      transition: all 0.3s;
+    }
+
+    .btn-danger:hover:not(:disabled) {
+      box-shadow: 0 0 25px rgba(239, 68, 68, 0.4);
+      transform: translateY(-1px);
+    }
+
+    .btn-danger:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .btn-amber {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      box-shadow: 0 0 15px rgba(245, 158, 11, 0.2);
+      transition: all 0.3s;
+    }
+
+    .btn-amber:hover:not(:disabled) {
+      box-shadow: 0 0 25px rgba(245, 158, 11, 0.4);
+      transform: translateY(-1px);
+    }
+
+    .btn-amber:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .btn-gray {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: all 0.3s;
+    }
+
+    .btn-gray:hover:not(:disabled) {
+      background: rgba(255, 255, 255, 0.12);
+      transform: translateY(-1px);
+    }
+
+    .btn-gray:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .stat-card {
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .badge-pending {
+      background: rgba(148, 163, 184, 0.15);
+      color: #94a3b8;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+    }
+
+    .badge-sending {
+      background: rgba(59, 130, 246, 0.15);
+      color: #60a5fa;
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      animation: pulse-blue 1.5s infinite;
+    }
+
+    .badge-sent {
+      background: rgba(37, 211, 102, 0.15);
+      color: #25D366;
+      border: 1px solid rgba(37, 211, 102, 0.3);
+    }
+
+    .badge-failed {
+      background: rgba(239, 68, 68, 0.12);
+      color: #f87171;
+      border: 1px solid rgba(239, 68, 68, 0.25);
+    }
+
+    @keyframes pulse-blue {
+
+      0%,
+      100% {
+        box-shadow: 0 0 0 0 rgba(59, 130, 246, 0)
+      }
+
+      50% {
+        box-shadow: 0 0 6px 2px rgba(59, 130, 246, 0.25)
+      }
+    }
+
+    .drop-zone {
+      border: 2px dashed rgba(37, 211, 102, 0.3);
+      transition: all 0.3s;
+    }
+
+    .drop-zone.drag-over {
+      border-color: #25D366;
+      background: rgba(37, 211, 102, 0.07);
+    }
+
+    .spinner {
+      width: 18px;
+      height: 18px;
+      border: 2px solid rgba(255, 255, 255, 0.25);
+      border-top-color: #25D366;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      display: inline-block;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .data-table th {
+      background: rgba(255, 255, 255, 0.04);
+      text-transform: uppercase;
+      font-size: 0.65rem;
+      letter-spacing: 0.08em;
+      color: #64748b;
+    }
+
+    .data-table tr {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+      transition: background 0.2s;
+    }
+
+    .data-table tr:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .countdown-wrap {
+      position: relative;
+      width: 56px;
+      height: 56px;
+    }
+
+    .countdown-ring {
+      transform: rotate(-90deg);
+    }
+
+    .countdown-bg {
+      fill: none;
+      stroke: rgba(37, 211, 102, 0.1);
+      stroke-width: 3;
+    }
+
+    .countdown-fg {
+      fill: none;
+      stroke: #25D366;
+      stroke-width: 3;
+      stroke-linecap: round;
+      transition: stroke-dashoffset 1s linear;
+    }
+
+    .conn-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .conn-dot.online {
+      background: #25D366;
+      box-shadow: 0 0 6px #25D366;
+      animation: pulseDot 2s infinite;
+    }
+
+    .conn-dot.offline {
+      background: #ef4444;
+    }
+
+    .conn-dot.amber {
+      background: #f59e0b;
+      box-shadow: 0 0 6px #f59e0b;
+      animation: pulseDot 1s infinite;
+    }
+
+    @keyframes pulseDot {
+
+      0%,
+      100% {
+        opacity: 1
+      }
+
+      50% {
+        opacity: 0.5
+      }
+    }
+
+    ::-webkit-scrollbar {
+      width: 5px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: rgba(37, 211, 102, 0.2);
+      border-radius: 4px;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    .fade-in {
+      animation: fadeInUp 0.5s ease forwards;
+    }
+
+    .progress-bar-inner {
+      background: linear-gradient(90deg, #128C7E, #25D366);
+      border-radius: 4px;
+      transition: width 0.6s ease;
+    }
+
+    .file-pill {
+      background: rgba(37, 211, 102, 0.08);
+      border: 1px solid rgba(37, 211, 102, 0.2);
+      border-radius: 8px;
+    }
+
+    /* QR panel states */
+    .wa-working {
+      background: rgba(37, 211, 102, 0.06);
+      border-color: rgba(37, 211, 102, 0.25);
+    }
+
+    .wa-scanning {
+      background: rgba(245, 158, 11, 0.06);
+      border-color: rgba(245, 158, 11, 0.2);
+    }
+
+    .wa-failed {
+      background: rgba(239, 68, 68, 0.06);
+      border-color: rgba(239, 68, 68, 0.2);
+    }
+
+    /* Toast */
+    #toast {
+      position: fixed;
+      top: 24px;
+      right: 24px;
+      z-index: 999;
+      transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    }
+
+    #toast.hidden {
+      opacity: 0;
+      transform: translateX(110%);
+      pointer-events: none;
+    }
+
+    #toast.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Toast -->
+  <div id="toast"
+    class="hidden glass rounded-xl px-5 py-3 text-sm font-medium flex items-center gap-3 shadow-xl max-w-xs">
+    <span id="toast-icon">✓</span><span id="toast-msg"></span>
+  </div>
+
+  <!-- Header -->
+  <header class="glass border-b border-white/[0.06] sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl glass-green flex items-center justify-center text-lg">📱</div>
+        <div>
+          <h1 class="font-bold text-lg text-white tracking-tight">WhatsApp Automation</h1>
+          <p class="text-xs text-slate-500">WAHA API Integration</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="conn-dot offline" id="conn-dot"></span>
+        <span id="conn-text" class="text-slate-400 text-xs">Connecting…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 py-8 space-y-6">
+
+    <!-- ═══════════════════════════════════════════════════════════
+       STEP 1 — WhatsApp Connection (QR Scan)
+  ════════════════════════════════════════════════════════════ -->
+    <div id="wa-panel" class="glass rounded-2xl p-6 fade-in transition-all duration-500">
+      <div class="flex flex-wrap items-start gap-6">
+
+        <!-- Icon + status -->
+        <div class="flex items-center gap-4 min-w-0">
+          <div class="w-12 h-12 rounded-2xl glass-green flex items-center justify-center text-2xl shrink-0">📱</div>
+          <div>
+            <div class="flex items-center gap-1.5 mb-0.5">
+              <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Step 1</p>
+            </div>
+            <h2 class="font-bold text-white text-sm">Connect WhatsApp</h2>
+            <div class="flex items-center gap-2 mt-1">
+              <span id="wa-dot" class="conn-dot offline"></span>
+              <span id="wa-status-text" class="text-xs text-slate-400">Not connected — click Connect to begin</span>
+            </div>
+            <p id="wa-me" class="text-xs text-green-400 font-medium mt-1" style="display:none"></p>
+          </div>
+        </div>
+
+        <!-- QR Code area -->
+        <div id="qr-area" style="display:none" class="flex flex-col items-center gap-3">
+          <div class="relative">
+            <img id="qr-img" src="" alt="WhatsApp QR Code"
+              class="w-48 h-48 rounded-xl border-2 border-amber-400/40 bg-white p-1" />
+            <div id="qr-overlay" style="display:none"
+              class="absolute inset-0 rounded-xl bg-black/70 flex items-center justify-center">
+              <span class="spinner"></span>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400 text-center max-w-xs">
+            Open WhatsApp → <strong class="text-white">⋮ Menu → Linked Devices → Link a Device</strong> → scan this QR
+          </p>
+          <p id="qr-expire" class="text-xs text-amber-400 font-medium"></p>
+        </div>
+
+        <!-- Spinner / waiting state -->
+        <div id="wa-waiting" style="display:none" class="flex items-center gap-3 py-4">
+          <span class="spinner" style="width:24px;height:24px;border-width:3px;"></span>
+          <span id="wa-waiting-text" class="text-sm text-slate-400">Starting session…</span>
+        </div>
+
+        <!-- Action buttons -->
+        <div class="flex gap-2 ml-auto self-start">
+          <button id="btn-wa-connect" class="btn-primary px-5 py-2.5 rounded-xl text-sm font-semibold text-white"
+            onclick="waConnect()">
+            🔗 Connect WhatsApp
+          </button>
+          <button id="btn-wa-logout" class="btn-danger px-5 py-2.5 rounded-xl text-sm font-semibold text-white"
+            style="display:none" onclick="waLogout()">
+            ⏏ Disconnect
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════
+       STEP 2 — Upload + Stats
+  ════════════════════════════════════════════════════════════ -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 fade-in" style="animation-delay:0.05s">
+
+      <!-- Upload Panel -->
+      <div class="lg:col-span-1 glass rounded-2xl p-6 space-y-4">
+        <h2 class="font-semibold text-white text-sm flex items-center gap-2">
+          <span
+            class="text-xs text-slate-500 uppercase tracking-wider font-semibold border border-slate-700 rounded px-1.5 py-0.5">Step
+            2</span>
+          📂 Upload Excel File
+        </h2>
+
+        <div id="drop-zone" class="drop-zone rounded-xl p-8 text-center cursor-pointer select-none"
+          onclick="document.getElementById('file-input').click()" ondragover="onDragOver(event)"
+          ondragleave="onDragLeave(event)" ondrop="onDrop(event)">
+          <div class="text-3xl mb-2" id="drop-icon">📊</div>
+          <p class="text-sm text-slate-400" id="drop-text">Drag & drop <span class="text-green-400 font-medium">.xlsx /
+              .xls</span> files here</p>
+          <p class="text-xs text-slate-600 mt-1">or click to browse • multiple files supported</p>
+          <input id="file-input" type="file" accept=".xlsx,.xls" multiple class="hidden"
+            onchange="handleFileSelect(this.files)" />
+        </div>
+
+        <div id="file-list" style="display:none" class="space-y-2">
+          <p class="text-xs text-slate-500 font-medium uppercase tracking-wider">Uploading…</p>
+          <div id="file-pills" class="space-y-1"></div>
+        </div>
+
+        <p id="upload-status" style="display:none" class="text-xs text-slate-500 text-center"></p>
+      </div>
+
+      <!-- Stats -->
+      <div class="lg:col-span-2 grid grid-cols-2 gap-4">
+        <div class="stat-card glass rounded-2xl p-5">
+          <p class="text-xs text-slate-500 uppercase tracking-wider">Total Contacts</p>
+          <p class="text-4xl font-bold text-white mt-1" id="stat-total">0</p>
+          <div class="w-full h-1.5 rounded-full bg-white/5 mt-3">
+            <div class="progress-bar-inner h-1.5" id="prog-bar" style="width:0%"></div>
+          </div>
+        </div>
+        <div class="stat-card glass rounded-2xl p-5">
+          <p class="text-xs text-slate-500 uppercase tracking-wider">Messages Sent</p>
+          <p class="text-4xl font-bold text-green-400 mt-1" id="stat-sent">0</p>
+          <p class="text-xs text-slate-600 mt-2">✓ Delivered</p>
+        </div>
+        <div class="stat-card glass rounded-2xl p-5">
+          <p class="text-xs text-slate-500 uppercase tracking-wider">Pending</p>
+          <p class="text-4xl font-bold text-blue-400 mt-1" id="stat-pending">0</p>
+          <p class="text-xs text-slate-600 mt-2">⏳ Waiting in queue</p>
+        </div>
+        <div class="stat-card glass rounded-2xl p-5">
+          <p class="text-xs text-slate-500 uppercase tracking-wider">Failed</p>
+          <p class="text-4xl font-bold text-red-400 mt-1" id="stat-failed">0</p>
+          <p id="retry-hint" class="text-xs text-slate-600 mt-2">— No failures</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════
+       Controls + Countdown
+  ════════════════════════════════════════════════════════════ -->
+    <div class="glass rounded-2xl p-5 flex flex-wrap items-center gap-4 fade-in" style="animation-delay:0.1s">
+      <div class="flex items-center gap-3 flex-1">
+        <div id="queue-status-icon" class="text-2xl">⏸</div>
+        <div>
+          <p class="text-white font-semibold text-sm" id="queue-status-text">Queue Idle</p>
+          <p class="text-xs text-slate-500" id="queue-status-sub">Upload an Excel file and connect WhatsApp to begin</p>
+        </div>
+      </div>
+
+      <div id="countdown-section" style="display:none" class="flex items-center gap-3">
+        <div class="countdown-wrap">
+          <svg class="countdown-ring" viewBox="0 0 56 56" width="56" height="56">
+            <circle class="countdown-bg" cx="28" cy="28" r="22" />
+            <circle class="countdown-fg" cx="28" cy="28" r="22" id="countdown-circle" stroke-dasharray="138.23"
+              stroke-dashoffset="0" />
+          </svg>
+          <div class="absolute inset-0 flex items-center justify-center">
+            <span class="text-xs font-bold text-green-400" id="countdown-num">0</span>
+          </div>
+        </div>
+        <div>
+          <p class="text-xs text-slate-500">Next message in</p>
+          <p class="text-sm text-white font-semibold" id="countdown-label">0s</p>
+        </div>
+      </div>
+
+      <div class="flex gap-2 flex-wrap">
+        <button id="btn-start" class="btn-primary px-5 py-2 rounded-xl text-sm font-semibold text-white"
+          onclick="startQueue()" disabled>▶ Start</button>
+        <button id="btn-stop" class="btn-danger px-5 py-2 rounded-xl text-sm font-semibold text-white"
+          onclick="stopQueue()" disabled>⏹ Stop</button>
+        <button id="btn-retry" class="btn-amber px-5 py-2 rounded-xl text-sm font-semibold text-white"
+          onclick="retryFailed()" disabled>↺ Retry Failed</button>
+        <button id="btn-clear" class="btn-gray px-5 py-2 rounded-xl text-sm font-semibold text-white"
+          onclick="clearQueue()">🗑 Clear</button>
+      </div>
+    </div>
+
+    <!-- Contact Queue Table -->
+    <div class="glass rounded-2xl overflow-hidden fade-in" style="animation-delay:0.15s">
+      <div class="px-6 py-4 border-b border-white/[0.06] flex items-center justify-between">
+        <h2 class="font-semibold text-white text-sm">📋 Contact Queue</h2>
+        <span class="text-xs text-slate-500" id="queue-count">0 contacts</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="data-table w-full text-sm">
+          <thead>
+            <tr>
+              <th class="px-6 py-3 text-left">#</th>
+              <th class="px-6 py-3 text-left">Business Name</th>
+              <th class="px-6 py-3 text-left">Phone</th>
+              <th class="px-6 py-3 text-left">Has Website</th>
+              <th class="px-6 py-3 text-left">Status</th>
+              <th class="px-6 py-3 text-left">Time</th>
+            </tr>
+          </thead>
+          <tbody id="queue-tbody">
+            <tr>
+              <td colspan="6" class="px-6 py-12 text-center text-slate-600">No contacts loaded. Upload an Excel file.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Message Logs -->
+    <div class="glass rounded-2xl overflow-hidden fade-in" style="animation-delay:0.2s">
+      <div class="px-6 py-4 border-b border-white/[0.06] flex items-center justify-between">
+        <h2 class="font-semibold text-white text-sm">📝 Message Logs</h2>
+        <span class="text-xs text-slate-500" id="log-count">0 entries</span>
+      </div>
+      <div class="overflow-x-auto max-h-72 overflow-y-auto">
+        <table class="data-table w-full text-sm">
+          <thead class="sticky top-0">
+            <tr>
+              <th class="px-6 py-3 text-left">Phone</th>
+              <th class="px-6 py-3 text-left">Business Name</th>
+              <th class="px-6 py-3 text-left">Status</th>
+              <th class="px-6 py-3 text-left">Error</th>
+              <th class="px-6 py-3 text-left">Timestamp</th>
+            </tr>
+          </thead>
+          <tbody id="logs-tbody">
+            <tr>
+              <td colspan="5" class="px-6 py-10 text-center text-slate-600">No logs yet.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </main>
+
+  <script>
+    // ─────────────────────────────────────────────
+    // State
+    // ─────────────────────────────────────────────
+    let selectedFiles = [];
+    let currentStats = {};
+    let currentQueue = [];
+    let countdownMax = 0;
+    const CIRCUMFERENCE = 138.23;
+
+    // WhatsApp session polling
+    let waStatus = 'UNKNOWN';
+    let waPollInterval = null;
+    let qrRefreshInterval = null;
+
+    // ─────────────────────────────────────────────
+    // SSE
+    // ─────────────────────────────────────────────
+    let evtSource = null;
+    function connectSSE() {
+      evtSource = new EventSource('/events');
+      evtSource.onopen = () => {
+        document.getElementById('conn-dot').className = 'conn-dot online';
+        document.getElementById('conn-text').textContent = 'Connected';
+      };
+      evtSource.onmessage = (e) => {
+        const data = JSON.parse(e.data);
+        if (data.stats) updateStats(data.stats);
+        if (data.queue) updateQueueTable(data.queue);
+        if (data.logs) updateLogsTable(data.logs);
+        if (data.type === 'delay_start') { countdownMax = data.countdown; showCountdown(data.countdown); }
+        if (data.type === 'countdown') showCountdown(data.countdown);
+        if (data.type === 'queue_started') { setQueueRunningUI(true); toast('Queue started ▶', 'success'); }
+        if (data.type === 'queue_stopped') { setQueueRunningUI(false); hideCountdown(); toast('Queue stopped ⏹', 'info'); }
+        if (data.type === 'queue_complete') { setQueueRunningUI(false); hideCountdown(); toast('🎉 All messages processed!', 'success'); }
+        if (data.type === 'queue_cleared') { setQueueRunningUI(false); hideCountdown(); updateQueueTable([]); updateLogsTable([]); }
+      };
+      evtSource.onerror = () => {
+        document.getElementById('conn-dot').className = 'conn-dot offline';
+        document.getElementById('conn-text').textContent = 'Reconnecting…';
+        evtSource.close();
+        setTimeout(connectSSE, 3000);
+      };
+    }
+
+    // ─────────────────────────────────────────────
+    // WhatsApp Session / QR
+    // ─────────────────────────────────────────────
+    async function waConnect() {
+      document.getElementById('btn-wa-connect').style.display = 'none';
+      showWaWaiting('Starting session…');
+      try {
+        const r = await fetch('/waha/start-session', { method: 'POST' });
+        const d = await r.json();
+        if (!d.success) { toast('WAHA error: ' + d.message, 'error'); showWaIdle(); return; }
+        // Start polling for status
+        startWaPoll();
+      } catch (e) {
+        toast('Cannot reach WAHA — is Docker running? ' + e.message, 'error');
+        showWaIdle();
+      }
+    }
+
+    function startWaPoll() {
+      if (waPollInterval) clearInterval(waPollInterval);
+      pollWaStatus(); // immediate first check
+      waPollInterval = setInterval(pollWaStatus, 3000);
+    }
+
+    async function pollWaStatus() {
+      try {
+        const r = await fetch('/waha/session-status');
+        const d = await r.json();
+        const status = d.status || 'UNKNOWN';
+        if (status === waStatus) return; // no change
+        waStatus = status;
+        applyWaStatus(status, d.me);
+      } catch (_) { }
+    }
+
+    function applyWaStatus(status, me) {
+      const panel = document.getElementById('wa-panel');
+      panel.classList.remove('wa-working', 'wa-scanning', 'wa-failed');
+
+      if (status === 'WORKING') {
+        clearInterval(waPollInterval);
+        stopQrRefresh();
+        hideWaWaiting();
+        showEl('qr-area', false);
+        document.getElementById('wa-dot').className = 'conn-dot online';
+        document.getElementById('wa-status-text').textContent = 'WhatsApp connected ✓';
+        if (me?.pushName || me?.id) {
+          const meEl = document.getElementById('wa-me');
+          meEl.textContent = (me.pushName ? me.pushName + ' · ' : '') + (me.id?.user || '');
+          meEl.style.display = 'block';
+        }
+        showEl('btn-wa-connect', false);
+        showEl('btn-wa-logout', true);
+        panel.classList.add('wa-working');
+        toast('✅ WhatsApp connected!', 'success');
+
+      } else if (status === 'SCAN_QR_CODE') {
+        hideWaWaiting();
+        document.getElementById('wa-dot').className = 'conn-dot amber';
+        document.getElementById('wa-status-text').textContent = 'Scan QR code with your phone';
+        showEl('qr-area', true);
+        panel.classList.add('wa-scanning');
+        loadQr(); // load immediately
+        startQrRefresh(); // refresh every 18s (QR valid ~20s)
+
+      } else if (status === 'STARTING') {
+        showWaWaiting('Starting WhatsApp session…');
+        document.getElementById('wa-dot').className = 'conn-dot amber';
+
+      } else if (status === 'FAILED') {
+        hideWaWaiting();
+        showEl('qr-area', false);
+        stopQrRefresh();
+        document.getElementById('wa-dot').className = 'conn-dot offline';
+        document.getElementById('wa-status-text').textContent = 'Session failed — click Connect to retry';
+        panel.classList.add('wa-failed');
+        showEl('btn-wa-connect', true);
+        document.getElementById('btn-wa-connect').textContent = '🔄 Retry Connection';
+        clearInterval(waPollInterval);
+
+      } else if (status === 'STOPPED') {
+        hideWaWaiting();
+        document.getElementById('wa-dot').className = 'conn-dot offline';
+        document.getElementById('wa-status-text').textContent = 'Session stopped — click Connect';
+        showEl('btn-wa-connect', true);
+
+      } else {
+        // UNKNOWN / STARTING
+        document.getElementById('wa-status-text').textContent = `Status: ${status}`;
+      }
+    }
+
+    async function loadQr() {
+      const img = document.getElementById('qr-img');
+      const overlay = document.getElementById('qr-overlay');
+      overlay.style.display = 'flex';
+      // Cache-bust param so browser doesn't cache old QR
+      img.src = '/waha/qr?t=' + Date.now();
+      img.onload = () => { overlay.style.display = 'none'; };
+      img.onerror = () => { overlay.style.display = 'none'; };
+    }
+
+    function startQrRefresh() {
+      stopQrRefresh();
+      let seconds = 18;
+      document.getElementById('qr-expire').textContent = `QR refreshes in ${seconds}s`;
+      qrRefreshInterval = setInterval(() => {
+        seconds--;
+        if (seconds <= 0) {
+          seconds = 18;
+          loadQr();
+        }
+        document.getElementById('qr-expire').textContent = `QR refreshes in ${seconds}s`;
+      }, 1000);
+    }
+
+    function stopQrRefresh() {
+      if (qrRefreshInterval) { clearInterval(qrRefreshInterval); qrRefreshInterval = null; }
+      document.getElementById('qr-expire').textContent = '';
+    }
+
+    async function waLogout() {
+      try {
+        await fetch('/waha/logout', { method: 'POST' });
+        toast('Disconnected from WhatsApp', 'info');
+      } catch (_) { }
+      waStatus = 'UNKNOWN';
+      stopQrRefresh();
+      clearInterval(waPollInterval);
+      showEl('btn-wa-logout', false);
+      showEl('btn-wa-connect', true);
+      document.getElementById('btn-wa-connect').textContent = '🔗 Connect WhatsApp';
+      document.getElementById('wa-dot').className = 'conn-dot offline';
+      document.getElementById('wa-status-text').textContent = 'Not connected — click Connect to begin';
+      document.getElementById('wa-me').style.display = 'none';
+      showEl('qr-area', false);
+      hideWaWaiting();
+      document.getElementById('wa-panel').className = 'glass rounded-2xl p-6 fade-in transition-all duration-500';
+    }
+
+    function showWaWaiting(msg) {
+      document.getElementById('wa-waiting').style.display = 'flex';
+      document.getElementById('wa-waiting-text').textContent = msg;
+    }
+    function hideWaWaiting() {
+      document.getElementById('wa-waiting').style.display = 'none';
+    }
+    function showWaIdle() {
+      hideWaWaiting();
+      showEl('btn-wa-connect', true);
+      document.getElementById('wa-dot').className = 'conn-dot offline';
+      document.getElementById('wa-status-text').textContent = 'Not connected — click Connect to begin';
+    }
+    function showEl(id, show) {
+      document.getElementById(id).style.display = show ? '' : 'none';
+    }
+
+    // ─────────────────────────────────────────────
+    // Stats
+    // ─────────────────────────────────────────────
+    function updateStats(stats) {
+      currentStats = stats;
+      document.getElementById('stat-total').textContent = stats.total;
+      document.getElementById('stat-sent').textContent = stats.sent;
+      document.getElementById('stat-pending').textContent = stats.pending;
+      document.getElementById('stat-failed').textContent = stats.failed;
+      const pct = stats.total > 0 ? Math.round((stats.sent / stats.total) * 100) : 0;
+      document.getElementById('prog-bar').style.width = pct + '%';
+      const hint = document.getElementById('retry-hint');
+      if (stats.failed > 0) { hint.textContent = '⚠ Click Retry Failed'; hint.className = 'text-xs text-red-400 mt-2'; }
+      else { hint.textContent = '— No failures'; hint.className = 'text-xs text-slate-600 mt-2'; }
+      updateButtons(stats);
+      updateQueueStatusText(stats);
+    }
+    function updateButtons(s) {
+      document.getElementById('btn-start').disabled = !s.pending || s.isRunning;
+      document.getElementById('btn-stop').disabled = !s.isRunning;
+      document.getElementById('btn-retry').disabled = !s.failed || s.isRunning;
+    }
+    function updateQueueStatusText(s) {
+      const icon = document.getElementById('queue-status-icon');
+      const text = document.getElementById('queue-status-text');
+      const sub = document.getElementById('queue-status-sub');
+      if (s.isRunning) { icon.textContent = '🟢'; text.textContent = 'Queue Running'; sub.textContent = `Sending… ${s.sent}/${s.total} complete`; }
+      else if (s.pending > 0) { icon.textContent = '⏸'; text.textContent = 'Queue Paused'; sub.textContent = `${s.pending} messages waiting – click Start`; }
+      else if (s.total > 0 && !s.pending) { icon.textContent = '✅'; text.textContent = 'Queue Complete'; sub.textContent = `${s.sent} sent, ${s.failed} failed`; }
+      else { icon.textContent = '⏸'; text.textContent = 'Queue Idle'; sub.textContent = 'Upload an Excel file and connect WhatsApp to begin'; }
+    }
+    function setQueueRunningUI(running) {
+      document.getElementById('btn-start').disabled = running || !currentStats.pending;
+      document.getElementById('btn-stop').disabled = !running;
+    }
+
+    // ─────────────────────────────────────────────
+    // Countdown ring
+    // ─────────────────────────────────────────────
+    function showCountdown(seconds) {
+      document.getElementById('countdown-section').style.display = 'flex';
+      document.getElementById('countdown-num').textContent = seconds + 's';
+      document.getElementById('countdown-label').textContent = seconds + 's';
+      const max = countdownMax || seconds || 1;
+      document.getElementById('countdown-circle').style.strokeDashoffset = CIRCUMFERENCE * (1 - seconds / max);
+    }
+    function hideCountdown() { document.getElementById('countdown-section').style.display = 'none'; }
+
+    // ─────────────────────────────────────────────
+    // Queue table
+    // ─────────────────────────────────────────────
+    function updateQueueTable(queue) {
+      currentQueue = queue;
+      document.getElementById('queue-count').textContent = `${queue.length} contacts`;
+      const tbody = document.getElementById('queue-tbody');
+      if (!queue.length) {
+        tbody.innerHTML = '<tr><td colspan="6" class="px-6 py-12 text-center text-slate-600">No contacts loaded. Upload an Excel file.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = queue.map((c, i) => `
+    <tr>
+      <td class="px-6 py-3 text-slate-500">${i + 1}</td>
+      <td class="px-6 py-3 text-white font-medium">${esc(c.businessName)}</td>
+      <td class="px-6 py-3 text-slate-300">${esc(c.phone)}</td>
+      <td class="px-6 py-3 text-xs ${c.hasWebsite?.toLowerCase() === 'yes' ? 'text-green-400' : 'text-slate-500'}">
+        ${c.hasWebsite?.toLowerCase() === 'yes' ? '✓ Yes' : '✗ No'}
+      </td>
+      <td class="px-6 py-3">${badge(c.status)}</td>
+      <td class="px-6 py-3 text-slate-500 text-xs">${c.sentAt ? fmtDate(c.sentAt) : c.failedAt ? fmtDate(c.failedAt) : '—'}</td>
+    </tr>`).join('');
+    }
+    function badge(s) {
+      const m = {
+        pending: '<span class="badge-pending text-xs px-2.5 py-0.5 rounded-full font-medium">Pending</span>',
+        sending: '<span class="badge-sending text-xs px-2.5 py-0.5 rounded-full font-medium flex items-center gap-1 w-fit"><span class="spinner" style="width:10px;height:10px;border-width:1.5px"></span>Sending</span>',
+        sent: '<span class="badge-sent text-xs px-2.5 py-0.5 rounded-full font-medium">✓ Sent</span>',
+        failed: '<span class="badge-failed text-xs px-2.5 py-0.5 rounded-full font-medium">✗ Failed</span>',
+      };
+      return m[s] || `<span class="text-slate-500 text-xs">${s}</span>`;
+    }
+
+    // ─────────────────────────────────────────────
+    // Logs table
+    // ─────────────────────────────────────────────
+    function updateLogsTable(logs) {
+      document.getElementById('log-count').textContent = `${logs.length} entries`;
+      const tbody = document.getElementById('logs-tbody');
+      if (!logs.length) { tbody.innerHTML = '<tr><td colspan="5" class="px-6 py-10 text-center text-slate-600">No logs yet.</td></tr>'; return; }
+      tbody.innerHTML = [...logs].reverse().map(l => `
+    <tr>
+      <td class="px-6 py-3 text-slate-300">${esc(l.phone)}</td>
+      <td class="px-6 py-3 text-white">${esc(l.businessName)}</td>
+      <td class="px-6 py-3">${badge(l.status)}</td>
+      <td class="px-6 py-3 text-red-400 text-xs">${l.error ? esc(l.error) : '—'}</td>
+      <td class="px-6 py-3 text-slate-500 text-xs">${fmtDate(l.timestamp)}</td>
+    </tr>`).join('');
+    }
+
+    // ─────────────────────────────────────────────
+    // File upload
+    // ─────────────────────────────────────────────
+    function handleFileSelect(files) {
+      selectedFiles = Array.from(files);
+      if (selectedFiles.length > 0) { showFilePills(); setTimeout(() => uploadFiles(), 500); }
+    }
+    function onDragOver(e) { e.preventDefault(); document.getElementById('drop-zone').classList.add('drag-over'); }
+    function onDragLeave() { document.getElementById('drop-zone').classList.remove('drag-over'); }
+    function onDrop(e) { e.preventDefault(); document.getElementById('drop-zone').classList.remove('drag-over'); handleFileSelect(e.dataTransfer.files); }
+
+    function showFilePills() {
+      const list = document.getElementById('file-list');
+      const pills = document.getElementById('file-pills');
+      list.style.display = 'block';
+      pills.innerHTML = selectedFiles.map(f => `
+    <div class="file-pill px-3 py-2 flex items-center gap-2">
+      <span class="text-xs">📊</span>
+      <span class="text-xs text-slate-300 truncate">${esc(f.name)}</span>
+      <span class="text-xs text-slate-600">${(f.size / 1024).toFixed(0)} KB</span>
+      <span class="ml-auto"><span class="spinner" style="width:12px;height:12px;border-width:1.5px"></span></span>
+    </div>`).join('');
+    }
+
+    async function uploadFiles() {
+      if (!selectedFiles.length) return;
+      const icon = document.getElementById('drop-icon');
+      const text = document.getElementById('drop-text');
+      icon.textContent = '⏳';
+      const fd = new FormData();
+      selectedFiles.forEach(f => fd.append('files', f));
+      try {
+        const r = await fetch('/upload', { method: 'POST', body: fd });
+        const d = await r.json();
+        if (d.success) {
+          icon.textContent = '✅';
+          text.innerHTML = `<span class="text-green-400 font-medium">${d.message}</span>`;
+          toast('✓ ' + d.message, 'success');
+          setTimeout(() => { icon.textContent = '📊'; text.innerHTML = 'Drag & drop <span class="text-green-400 font-medium">.xlsx / .xls</span> files here'; }, 3500);
+        } else {
+          icon.textContent = '❌';
+          toast('Upload failed: ' + (d.message || 'error'), 'error');
+          setTimeout(() => { icon.textContent = '📊'; }, 3000);
+        }
+      } catch (e) {
+        icon.textContent = '❌';
+        toast('Upload error: ' + e.message, 'error');
+        setTimeout(() => { icon.textContent = '📊'; }, 3000);
+      }
+      selectedFiles = [];
+      document.getElementById('file-list').style.display = 'none';
+      document.getElementById('file-input').value = '';
+    }
+
+    // ─────────────────────────────────────────────
+    // Queue controls
+    // ─────────────────────────────────────────────
+    async function startQueue() {
+      const r = await fetch('/start', { method: 'POST' }).then(r => r.json()).catch(() => ({}));
+      if (!r.success) toast(r.message || 'Could not start', 'error');
+    }
+    async function stopQueue() { await fetch('/stop', { method: 'POST' }).catch(() => { }); }
+    async function retryFailed() {
+      const r = await fetch('/retry', { method: 'POST' }).then(r => r.json()).catch(() => ({}));
+      if (r.message) toast(r.message, 'success');
+    }
+    async function clearQueue() {
+      if (!confirm('Clear the entire queue and all logs?')) return;
+      await fetch('/clear', { method: 'POST' }).catch(() => { });
+    }
+
+    // ─────────────────────────────────────────────
+    // Helpers
+    // ─────────────────────────────────────────────
+    function fmtDate(iso) {
+      if (!iso) return '—';
+      return new Date(iso).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+    }
+    function esc(s) {
+      return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+    let toastT;
+    function toast(msg, type = 'success') {
+      const el = document.getElementById('toast');
+      const icon = document.getElementById('toast-icon');
+      const msgEl = document.getElementById('toast-msg');
+      const colors = { success: 'text-green-400', error: 'text-red-400', info: 'text-blue-400' };
+      const icons = { success: '✓', error: '✗', info: 'ℹ' };
+      icon.className = colors[type] || 'text-green-400';
+      icon.textContent = icons[type] || '✓';
+      msgEl.textContent = msg;
+      el.classList.remove('hidden');
+      requestAnimationFrame(() => el.classList.add('show'));
+      clearTimeout(toastT);
+      toastT = setTimeout(() => { el.classList.remove('show'); setTimeout(() => el.classList.add('hidden'), 400); }, 3500);
+    }
+
+    // ─────────────────────────────────────────────
+    // Init — also check if WAHA is already connected
+    // ─────────────────────────────────────────────
+    connectSSE();
+
+    // On load, silently check if WAHA is already WORKING
+    (async () => {
+      try {
+        const r = await fetch('/waha/session-status');
+        const d = await r.json();
+        if (d.status && d.status !== 'UNKNOWN') {
+          waStatus = ''; // force applyWaStatus to run
+          applyWaStatus(d.status, d.me);
+          if (d.status !== 'WORKING') startWaPoll();
+        }
+      } catch (_) { }
+    })();
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,913 @@
+{
+  "queue": [
+    {
+      "businessName": "Skinaa Clinic",
+      "phone": "9173000 09731",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T08:46:53.660Z"
+    },
+    {
+      "businessName": "Dr.Anita Vijay- Best| Dermatologist | Skin Specialist |Skin Doctor| Acne| Laser Hair| Treatment |Jaipur",
+      "phone": "9163759 77667",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T08:48:25.451Z"
+    },
+    {
+      "businessName": "Kaya Clinic - Malviya Nagar, Jaipur: Laser Hair Reduction, Acne Scar, Hair Loss, Skin Lightening & Fat Loss Treatments",
+      "phone": "9186575 69357",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "failed",
+      "retries": 1,
+      "error": "No LID for user\nnew Error (<anonymous>:6:31)",
+      "failedAt": "2026-03-14T08:49:11.917Z"
+    },
+    {
+      "businessName": "Varsity Skin & Wellness Clinic",
+      "phone": "9190025 90011",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T08:50:45.873Z"
+    },
+    {
+      "businessName": "Dr. Indu Kumari",
+      "phone": "9188609 10544",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T08:51:57.081Z"
+    },
+    {
+      "businessName": "Dermaplanet | Dr. Neha Prasad",
+      "phone": "9199285 50125",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T08:53:21.290Z"
+    },
+    {
+      "businessName": "DermaTrico - Dr. Syed's Best Skin Hair & Laser Clinic | Best Dermatologist in Saket & Malviya Nagar",
+      "phone": "9196678 66692",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T08:53:53.472Z"
+    },
+    {
+      "businessName": "Orchid Skin, Laser & Hair Clinic | Malviya Nagar, New Delhi",
+      "phone": "9185270 69639",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T08:55:09.327Z"
+    },
+    {
+      "businessName": "SkinQure - Skin Laser and Hair Clinic | Dr Jangid (Ex-AIIMS)",
+      "phone": "9192665 55500",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T08:56:18.231Z"
+    },
+    {
+      "businessName": "Dr Lipy Gupta",
+      "phone": "9198117 28073",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T08:57:17.633Z"
+    },
+    {
+      "businessName": "DERMA REGLOW",
+      "phone": "9178778 56942",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T08:59:03.025Z"
+    },
+    {
+      "businessName": "Skinfollics skin and hair transplant clinic",
+      "phone": "9196677 88362",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T08:59:56.006Z"
+    },
+    {
+      "businessName": "Skin Pride Clinic",
+      "phone": "9199719 02288",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:01:37.280Z"
+    },
+    {
+      "businessName": "Dr. vipul pareek MD Dermatologist",
+      "phone": "9170425 38140",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:02:15.603Z"
+    },
+    {
+      "businessName": "Dr Dhabhai Skin Clinic | Best Dermatologist In Jaipur | Skin Specialist In Jaipur",
+      "phone": "9197727 60561",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:03:18.744Z"
+    },
+    {
+      "businessName": "Dr. Jyoti Gupta | Best Dermatologist in South Delhi - Skin and Hair Clinic",
+      "phone": "9199997 39066",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:04:38.339Z"
+    },
+    {
+      "businessName": "Shree Shraddha Skin & Hair Clinic",
+      "phone": "9194610 60171",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:05:37.378Z"
+    },
+    {
+      "businessName": "Dr. Pachar's Skin Clinic",
+      "phone": "9176270 58990",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:07:24.633Z"
+    },
+    {
+      "businessName": "Myra Skin & Hair Solutions",
+      "phone": "9170420 74628",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:08:16.548Z"
+    },
+    {
+      "businessName": "Advanced GroHair & GloSkin",
+      "phone": "9190738 56789",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:09:02.121Z"
+    },
+    {
+      "businessName": "Pachouli Aesthetics and Wellness Clinic",
+      "phone": "9178020 28028",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:10:07.392Z"
+    },
+    {
+      "businessName": "Dr. Mahua's Aesthetic Clinic",
+      "phone": "9198702 06715",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:11:46.590Z"
+    },
+    {
+      "businessName": "Dr. Soni Gupta | Best Dermatologist, Aesthetic, Hair Transplant Surgeon, Filler, Botox, Acne Doctor in Shivalik | South Delhi",
+      "phone": "9188603 71010",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:13:45.098Z"
+    },
+    {
+      "businessName": "BODYclinix Best Weight loss & Slimming, Dermatologist, Skin Specialist, Advanced Laser & Hair Clinic In Delhi",
+      "phone": "9170553 05030",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:15:15.968Z"
+    },
+    {
+      "businessName": "Skin Solutions Skin, Hair, Lasers And Anti-aging",
+      "phone": "9185059 63693",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:17:16.460Z"
+    },
+    {
+      "businessName": "Skincare Studio - Best Skin Clinic in Malviya Nagar",
+      "phone": "9187500 58005",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:18:52.741Z"
+    },
+    {
+      "businessName": "DERMACOTIC SKIN, HAIR & COSMETIC CLINIC",
+      "phone": "9170733 25339",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:19:40.150Z"
+    },
+    {
+      "businessName": "Dr. Geetika Srivastava",
+      "phone": "9198703 95069",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:21:08.333Z"
+    },
+    {
+      "businessName": "Dr Shehla Agarwal, Best Dermatologist in South Delhi, Skin Specialist In Delhi, Laser Hair Removal, PRP for Hair/Skin Clinic",
+      "phone": "9198112 21757",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:21:52.051Z"
+    },
+    {
+      "businessName": "Dr. Kothiwala’s SkinEva Clinics",
+      "phone": "9185610 22226",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:23:42.577Z"
+    },
+    {
+      "businessName": "Skin rejuve wellness",
+      "phone": "9195990 53162",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:24:49.818Z"
+    },
+    {
+      "businessName": "Dr Priyanka Sharma",
+      "phone": "9194147 80777",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:25:27.690Z"
+    },
+    {
+      "businessName": "Skinaa Clinic - Dr. Atul Jain",
+      "phone": "9196492 19219",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:27:10.756Z"
+    },
+    {
+      "businessName": "skinn\"O\"hair Aesthetic Clinic",
+      "phone": "9188605 41141",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:28:44.042Z"
+    },
+    {
+      "businessName": "𝗖𝗛𝗔𝗜𝗧𝗔𝗡𝗬𝗔 𝗗𝗘𝗡𝗧𝗔𝗟 & 𝗦𝗞𝗜𝗡 𝗖𝗟𝗜𝗡𝗜𝗖 | 𝗔𝗘𝗦𝗧𝗛𝗘𝗧𝗜𝗖 𝗖𝗟𝗜𝗡𝗜𝗖 𝗜𝗡 𝗗𝗘𝗟𝗛𝗜 | 𝗗𝗘𝗡𝗧𝗔𝗟 - 𝗛𝗔𝗜𝗥 - 𝗦𝗞𝗜𝗡",
+      "phone": "9174284 80888",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:29:29.476Z"
+    },
+    {
+      "businessName": "Apex Hospitals",
+      "phone": "9198290 30011",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:30:44.928Z"
+    },
+    {
+      "businessName": "EVA - Eterna Vision & Aesthetics | Laser Hair Removal | Hair Transplant | Hydra Facial | Skin Clinic",
+      "phone": "9193113 31966",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:31:36.479Z"
+    },
+    {
+      "businessName": "Dr. S. R. Shukla",
+      "phone": "9170149 70748",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:33:29.049Z"
+    },
+    {
+      "businessName": "Dr. Neeraj Kumar",
+      "phone": "9180 4696 1837",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "failed",
+      "retries": 1,
+      "error": "No LID for user\nnew Error (<anonymous>:6:31)",
+      "failedAt": "2026-03-14T09:34:45.139Z"
+    },
+    {
+      "businessName": "Derma Circles",
+      "phone": "9180004 00082",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:36:26.197Z"
+    },
+    {
+      "businessName": "Dr Rashmi Sharma - Best Dermatologist in Delhi | Skin Specialist | Laser Hair Reduction | PRP | Mesotherapy | Medifacial",
+      "phone": "9199586 03164",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:38:23.351Z"
+    },
+    {
+      "businessName": "Dr. Venkatesh Purohit",
+      "phone": "9185888 30118",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "failed",
+      "retries": 1,
+      "error": "No LID for user\nnew Error (<anonymous>:6:31)",
+      "failedAt": "2026-03-14T09:40:13.866Z"
+    },
+    {
+      "businessName": "Aesthetic derm Clinic",
+      "phone": "9187005 70597",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:41:15.250Z"
+    },
+    {
+      "businessName": "Dr. Reena Lamba",
+      "phone": "9189550 00333",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:42:05.018Z"
+    },
+    {
+      "businessName": "Dr Jains Zero Figure Clinic",
+      "phone": "9193140 52011",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "failed",
+      "retries": 1,
+      "error": "No LID for user\nnew Error (<anonymous>:6:31)",
+      "failedAt": "2026-03-14T09:43:30.107Z"
+    },
+    {
+      "businessName": "Signature Skin Clinic",
+      "phone": "9194612 88880",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:44:08.827Z"
+    },
+    {
+      "businessName": "Dr Shankila Mittal- best Dermatologist pimple, hairloss,scar, vitiligo,alopecia, dandruff treatment",
+      "phone": "9198730 31015",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:45:45.417Z"
+    },
+    {
+      "businessName": "Dr Anuj Saigal- MedRootz Clinics | Best Dermatologist in Delhi | Best Hair Transplant in Delhi",
+      "phone": "· 083838 97193",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:46:17.813Z"
+    },
+    {
+      "businessName": "Dr. Venkatesh Purohit",
+      "phone": "· 085888 30118",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "failed",
+      "retries": 1,
+      "error": "No LID for user\nnew Error (<anonymous>:6:31)",
+      "failedAt": "2026-03-14T09:47:40.116Z"
+    },
+    {
+      "businessName": "Dr Ram Singh Meena",
+      "phone": "· 098291 77003",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:49:07.837Z"
+    },
+    {
+      "businessName": "DermaOne Clinic",
+      "phone": "· 088106 07806",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:50:12.890Z"
+    },
+    {
+      "businessName": "Bodey Baysics",
+      "phone": "· 097117 49674",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:50:53.655Z"
+    },
+    {
+      "businessName": "Aesthetic derm Clinic",
+      "phone": "· 087005 70597",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:51:29.604Z"
+    },
+    {
+      "businessName": "Skinaa Clinic - Dr. Atul Jain",
+      "phone": "· 096492 19219",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:53:02.875Z"
+    },
+    {
+      "businessName": "Dr. Kothiwala’s SkinEva Clinics",
+      "phone": "· 085610 22226",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:54:09.349Z"
+    },
+    {
+      "businessName": "Dr Suruchi Puri - Best Dermatologist & Skin Specialist in Delhi, Skin Doctor, PRP Clinic/Acne Scar/Hair Fall Treatment Delhi",
+      "phone": "· 098680 80340",
+      "address": "",
+      "mapsLink": "",
+      "website": "",
+      "status": "sent",
+      "retries": 0,
+      "sentAt": "2026-03-14T09:55:05.582Z"
+    }
+  ],
+  "logs": [
+    {
+      "phone": "9173000 09731",
+      "businessName": "Skinaa Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T08:46:53.660Z"
+    },
+    {
+      "phone": "9163759 77667",
+      "businessName": "Dr.Anita Vijay- Best| Dermatologist | Skin Specialist |Skin Doctor| Acne| Laser Hair| Treatment |Jaipur",
+      "status": "sent",
+      "timestamp": "2026-03-14T08:48:25.451Z"
+    },
+    {
+      "phone": "9186575 69357",
+      "businessName": "Kaya Clinic - Malviya Nagar, Jaipur: Laser Hair Reduction, Acne Scar, Hair Loss, Skin Lightening & Fat Loss Treatments",
+      "status": "failed",
+      "error": "No LID for user\nnew Error (<anonymous>:6:31)",
+      "timestamp": "2026-03-14T08:49:11.917Z"
+    },
+    {
+      "phone": "9190025 90011",
+      "businessName": "Varsity Skin & Wellness Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T08:50:45.873Z"
+    },
+    {
+      "phone": "9188609 10544",
+      "businessName": "Dr. Indu Kumari",
+      "status": "sent",
+      "timestamp": "2026-03-14T08:51:57.081Z"
+    },
+    {
+      "phone": "9199285 50125",
+      "businessName": "Dermaplanet | Dr. Neha Prasad",
+      "status": "sent",
+      "timestamp": "2026-03-14T08:53:21.290Z"
+    },
+    {
+      "phone": "9196678 66692",
+      "businessName": "DermaTrico - Dr. Syed's Best Skin Hair & Laser Clinic | Best Dermatologist in Saket & Malviya Nagar",
+      "status": "sent",
+      "timestamp": "2026-03-14T08:53:53.472Z"
+    },
+    {
+      "phone": "9185270 69639",
+      "businessName": "Orchid Skin, Laser & Hair Clinic | Malviya Nagar, New Delhi",
+      "status": "sent",
+      "timestamp": "2026-03-14T08:55:09.327Z"
+    },
+    {
+      "phone": "9192665 55500",
+      "businessName": "SkinQure - Skin Laser and Hair Clinic | Dr Jangid (Ex-AIIMS)",
+      "status": "sent",
+      "timestamp": "2026-03-14T08:56:18.231Z"
+    },
+    {
+      "phone": "9198117 28073",
+      "businessName": "Dr Lipy Gupta",
+      "status": "sent",
+      "timestamp": "2026-03-14T08:57:17.633Z"
+    },
+    {
+      "phone": "9178778 56942",
+      "businessName": "DERMA REGLOW",
+      "status": "sent",
+      "timestamp": "2026-03-14T08:59:03.025Z"
+    },
+    {
+      "phone": "9196677 88362",
+      "businessName": "Skinfollics skin and hair transplant clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T08:59:56.006Z"
+    },
+    {
+      "phone": "9199719 02288",
+      "businessName": "Skin Pride Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:01:37.280Z"
+    },
+    {
+      "phone": "9170425 38140",
+      "businessName": "Dr. vipul pareek MD Dermatologist",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:02:15.603Z"
+    },
+    {
+      "phone": "9197727 60561",
+      "businessName": "Dr Dhabhai Skin Clinic | Best Dermatologist In Jaipur | Skin Specialist In Jaipur",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:03:18.744Z"
+    },
+    {
+      "phone": "9199997 39066",
+      "businessName": "Dr. Jyoti Gupta | Best Dermatologist in South Delhi - Skin and Hair Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:04:38.339Z"
+    },
+    {
+      "phone": "9194610 60171",
+      "businessName": "Shree Shraddha Skin & Hair Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:05:37.378Z"
+    },
+    {
+      "phone": "9176270 58990",
+      "businessName": "Dr. Pachar's Skin Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:07:24.633Z"
+    },
+    {
+      "phone": "9170420 74628",
+      "businessName": "Myra Skin & Hair Solutions",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:08:16.548Z"
+    },
+    {
+      "phone": "9190738 56789",
+      "businessName": "Advanced GroHair & GloSkin",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:09:02.121Z"
+    },
+    {
+      "phone": "9178020 28028",
+      "businessName": "Pachouli Aesthetics and Wellness Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:10:07.392Z"
+    },
+    {
+      "phone": "9198702 06715",
+      "businessName": "Dr. Mahua's Aesthetic Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:11:46.590Z"
+    },
+    {
+      "phone": "9188603 71010",
+      "businessName": "Dr. Soni Gupta | Best Dermatologist, Aesthetic, Hair Transplant Surgeon, Filler, Botox, Acne Doctor in Shivalik | South Delhi",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:13:45.098Z"
+    },
+    {
+      "phone": "9170553 05030",
+      "businessName": "BODYclinix Best Weight loss & Slimming, Dermatologist, Skin Specialist, Advanced Laser & Hair Clinic In Delhi",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:15:15.968Z"
+    },
+    {
+      "phone": "9185059 63693",
+      "businessName": "Skin Solutions Skin, Hair, Lasers And Anti-aging",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:17:16.460Z"
+    },
+    {
+      "phone": "9187500 58005",
+      "businessName": "Skincare Studio - Best Skin Clinic in Malviya Nagar",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:18:52.741Z"
+    },
+    {
+      "phone": "9170733 25339",
+      "businessName": "DERMACOTIC SKIN, HAIR & COSMETIC CLINIC",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:19:40.150Z"
+    },
+    {
+      "phone": "9198703 95069",
+      "businessName": "Dr. Geetika Srivastava",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:21:08.333Z"
+    },
+    {
+      "phone": "9198112 21757",
+      "businessName": "Dr Shehla Agarwal, Best Dermatologist in South Delhi, Skin Specialist In Delhi, Laser Hair Removal, PRP for Hair/Skin Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:21:52.051Z"
+    },
+    {
+      "phone": "9185610 22226",
+      "businessName": "Dr. Kothiwala’s SkinEva Clinics",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:23:42.577Z"
+    },
+    {
+      "phone": "9195990 53162",
+      "businessName": "Skin rejuve wellness",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:24:49.818Z"
+    },
+    {
+      "phone": "9194147 80777",
+      "businessName": "Dr Priyanka Sharma",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:25:27.690Z"
+    },
+    {
+      "phone": "9196492 19219",
+      "businessName": "Skinaa Clinic - Dr. Atul Jain",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:27:10.756Z"
+    },
+    {
+      "phone": "9188605 41141",
+      "businessName": "skinn\"O\"hair Aesthetic Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:28:44.042Z"
+    },
+    {
+      "phone": "9174284 80888",
+      "businessName": "𝗖𝗛𝗔𝗜𝗧𝗔𝗡𝗬𝗔 𝗗𝗘𝗡𝗧𝗔𝗟 & 𝗦𝗞𝗜𝗡 𝗖𝗟𝗜𝗡𝗜𝗖 | 𝗔𝗘𝗦𝗧𝗛𝗘𝗧𝗜𝗖 𝗖𝗟𝗜𝗡𝗜𝗖 𝗜𝗡 𝗗𝗘𝗟𝗛𝗜 | 𝗗𝗘𝗡𝗧𝗔𝗟 - 𝗛𝗔𝗜𝗥 - 𝗦𝗞𝗜𝗡",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:29:29.476Z"
+    },
+    {
+      "phone": "9198290 30011",
+      "businessName": "Apex Hospitals",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:30:44.928Z"
+    },
+    {
+      "phone": "9193113 31966",
+      "businessName": "EVA - Eterna Vision & Aesthetics | Laser Hair Removal | Hair Transplant | Hydra Facial | Skin Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:31:36.479Z"
+    },
+    {
+      "phone": "9170149 70748",
+      "businessName": "Dr. S. R. Shukla",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:33:29.049Z"
+    },
+    {
+      "phone": "9180 4696 1837",
+      "businessName": "Dr. Neeraj Kumar",
+      "status": "failed",
+      "error": "No LID for user\nnew Error (<anonymous>:6:31)",
+      "timestamp": "2026-03-14T09:34:45.139Z"
+    },
+    {
+      "phone": "9180004 00082",
+      "businessName": "Derma Circles",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:36:26.197Z"
+    },
+    {
+      "phone": "9199586 03164",
+      "businessName": "Dr Rashmi Sharma - Best Dermatologist in Delhi | Skin Specialist | Laser Hair Reduction | PRP | Mesotherapy | Medifacial",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:38:23.351Z"
+    },
+    {
+      "phone": "9185888 30118",
+      "businessName": "Dr. Venkatesh Purohit",
+      "status": "failed",
+      "error": "No LID for user\nnew Error (<anonymous>:6:31)",
+      "timestamp": "2026-03-14T09:40:13.866Z"
+    },
+    {
+      "phone": "9187005 70597",
+      "businessName": "Aesthetic derm Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:41:15.250Z"
+    },
+    {
+      "phone": "9189550 00333",
+      "businessName": "Dr. Reena Lamba",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:42:05.018Z"
+    },
+    {
+      "phone": "9193140 52011",
+      "businessName": "Dr Jains Zero Figure Clinic",
+      "status": "failed",
+      "error": "No LID for user\nnew Error (<anonymous>:6:31)",
+      "timestamp": "2026-03-14T09:43:30.107Z"
+    },
+    {
+      "phone": "9194612 88880",
+      "businessName": "Signature Skin Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:44:08.827Z"
+    },
+    {
+      "phone": "9198730 31015",
+      "businessName": "Dr Shankila Mittal- best Dermatologist pimple, hairloss,scar, vitiligo,alopecia, dandruff treatment",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:45:45.417Z"
+    },
+    {
+      "phone": "· 083838 97193",
+      "businessName": "Dr Anuj Saigal- MedRootz Clinics | Best Dermatologist in Delhi | Best Hair Transplant in Delhi",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:46:17.813Z"
+    },
+    {
+      "phone": "· 085888 30118",
+      "businessName": "Dr. Venkatesh Purohit",
+      "status": "failed",
+      "error": "No LID for user\nnew Error (<anonymous>:6:31)",
+      "timestamp": "2026-03-14T09:47:40.116Z"
+    },
+    {
+      "phone": "· 098291 77003",
+      "businessName": "Dr Ram Singh Meena",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:49:07.837Z"
+    },
+    {
+      "phone": "· 088106 07806",
+      "businessName": "DermaOne Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:50:12.890Z"
+    },
+    {
+      "phone": "· 097117 49674",
+      "businessName": "Bodey Baysics",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:50:53.655Z"
+    },
+    {
+      "phone": "· 087005 70597",
+      "businessName": "Aesthetic derm Clinic",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:51:29.604Z"
+    },
+    {
+      "phone": "· 096492 19219",
+      "businessName": "Skinaa Clinic - Dr. Atul Jain",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:53:02.875Z"
+    },
+    {
+      "phone": "· 085610 22226",
+      "businessName": "Dr. Kothiwala’s SkinEva Clinics",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:54:09.349Z"
+    },
+    {
+      "phone": "· 098680 80340",
+      "businessName": "Dr Suruchi Puri - Best Dermatologist & Skin Specialist in Delhi, Skin Doctor, PRP Clinic/Acne Scar/Hair Fall Treatment Delhi",
+      "status": "sent",
+      "timestamp": "2026-03-14T09:55:05.582Z"
+    }
+  ],
+  "lastProcessedIndex": 55
+}

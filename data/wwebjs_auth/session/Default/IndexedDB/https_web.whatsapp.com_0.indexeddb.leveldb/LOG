@@ -1,0 +1,250 @@
+2026/03/14-14:15:20.307 1594 Reusing MANIFEST C:\Users\vishw\Desktop\Projects-learnings\whatsapp-automation\data\wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/14-14:15:20.325 1594 Recovering log #161
+2026/03/14-14:15:20.330 1594 Reusing old log C:\Users\vishw\Desktop\Projects-learnings\whatsapp-automation\data\wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000161.log 
+2026/03/14-14:16:37.842 df8 Level-0 table #171: started
+2026/03/14-14:16:37.885 df8 Level-0 table #171: 1191880 bytes OK
+2026/03/14-14:16:37.887 df8 Delete type=0 #161
+2026/03/14-14:16:37.905 df8 Compacting 1@1 + 6@2 files
+2026/03/14-14:16:38.014 df8 Generated table #172@1: 63517 keys, 2228524 bytes
+2026/03/14-14:16:38.092 df8 Generated table #173@1: 19074 keys, 2173323 bytes
+2026/03/14-14:16:38.131 df8 Generated table #174@1: 1754 keys, 2139422 bytes
+2026/03/14-14:16:38.215 df8 Generated table #175@1: 31129 keys, 2215250 bytes
+2026/03/14-14:16:38.308 df8 Generated table #176@1: 60642 keys, 2198337 bytes
+2026/03/14-14:16:38.418 df8 Generated table #177@1: 90010 keys, 2237513 bytes
+2026/03/14-14:16:38.428 df8 Generated table #178@1: 3021 keys, 187578 bytes
+2026/03/14-14:16:38.428 df8 Compacted 1@1 + 6@2 files => 13379947 bytes
+2026/03/14-14:16:38.429 df8 compacted to: files[ 0 0 7 0 0 0 0 ]
+2026/03/14-14:16:40.538 df8 Level-0 table #180: started
+2026/03/14-14:16:40.584 df8 Level-0 table #180: 1027133 bytes OK
+2026/03/14-14:16:40.586 df8 Delete type=2 #163
+2026/03/14-14:16:40.587 df8 Delete type=2 #164
+2026/03/14-14:16:40.587 df8 Delete type=2 #165
+2026/03/14-14:16:40.587 df8 Delete type=2 #166
+2026/03/14-14:16:40.587 df8 Delete type=2 #167
+2026/03/14-14:16:40.587 df8 Delete type=2 #168
+2026/03/14-14:16:40.587 df8 Delete type=0 #170
+2026/03/14-14:16:40.587 df8 Delete type=2 #171
+2026/03/14-14:16:40.597 256c Compacting 1@1 + 6@2 files
+2026/03/14-14:16:40.709 256c Generated table #181@1: 60785 keys, 2225183 bytes
+2026/03/14-14:16:40.785 256c Generated table #182@1: 19390 keys, 2166932 bytes
+2026/03/14-14:16:40.828 256c Generated table #183@1: 1742 keys, 2138911 bytes
+2026/03/14-14:16:40.924 256c Generated table #184@1: 24690 keys, 2206803 bytes
+2026/03/14-14:16:41.018 256c Generated table #185@1: 62492 keys, 2202247 bytes
+2026/03/14-14:16:41.129 256c Generated table #186@1: 88034 keys, 2190820 bytes
+2026/03/14-14:16:41.129 256c Compacted 1@1 + 6@2 files => 13130896 bytes
+2026/03/14-14:16:41.130 256c compacted to: files[ 0 0 7 0 0 0 0 ]
+2026/03/14-14:16:41.131 256c Delete type=2 #172
+2026/03/14-14:16:41.132 256c Delete type=2 #173
+2026/03/14-14:16:41.132 256c Delete type=2 #174
+2026/03/14-14:16:41.132 256c Delete type=2 #175
+2026/03/14-14:16:41.132 256c Delete type=2 #176
+2026/03/14-14:16:41.132 256c Delete type=2 #177
+2026/03/14-14:16:41.132 256c Delete type=2 #180
+2026/03/14-14:17:05.438 df8 Level-0 table #188: started
+2026/03/14-14:17:05.475 df8 Level-0 table #188: 1038085 bytes OK
+2026/03/14-14:17:05.478 df8 Delete type=0 #179
+2026/03/14-14:17:05.485 df8 Compacting 1@1 + 7@2 files
+2026/03/14-14:17:05.593 df8 Generated table #189@1: 61119 keys, 2225612 bytes
+2026/03/14-14:17:05.659 df8 Generated table #190@1: 15266 keys, 2160821 bytes
+2026/03/14-14:17:05.699 df8 Generated table #191@1: 4389 keys, 2145538 bytes
+2026/03/14-14:17:05.792 df8 Generated table #192@1: 22702 keys, 2204782 bytes
+2026/03/14-14:17:05.891 df8 Generated table #193@1: 68491 keys, 2208552 bytes
+2026/03/14-14:17:05.997 df8 Generated table #194@1: 85062 keys, 2233328 bytes
+2026/03/14-14:17:06.003 df8 Generated table #195@1: 152 keys, 10116 bytes
+2026/03/14-14:17:06.003 df8 Compacted 1@1 + 7@2 files => 13188749 bytes
+2026/03/14-14:17:06.004 df8 compacted to: files[ 0 0 7 0 0 0 0 ]
+2026/03/14-14:17:06.005 df8 Delete type=2 #178
+2026/03/14-14:17:06.005 df8 Delete type=2 #181
+2026/03/14-14:17:06.005 df8 Delete type=2 #182
+2026/03/14-14:17:06.005 df8 Delete type=2 #183
+2026/03/14-14:17:06.006 df8 Delete type=2 #184
+2026/03/14-14:17:06.006 df8 Delete type=2 #185
+2026/03/14-14:17:06.006 df8 Delete type=2 #186
+2026/03/14-14:17:06.006 df8 Delete type=2 #188
+2026/03/14-14:17:30.297 df8 Level-0 table #197: started
+2026/03/14-14:17:30.342 df8 Level-0 table #197: 1172375 bytes OK
+2026/03/14-14:17:30.345 df8 Delete type=0 #187
+2026/03/14-14:17:30.349 df8 Compacting 1@1 + 6@2 files
+2026/03/14-14:17:30.453 df8 Generated table #198@1: 61271 keys, 2224933 bytes
+2026/03/14-14:17:30.526 df8 Generated table #199@1: 19261 keys, 2173660 bytes
+2026/03/14-14:17:30.565 df8 Generated table #200@1: 1762 keys, 2141439 bytes
+2026/03/14-14:17:30.650 df8 Generated table #201@1: 25245 keys, 2207239 bytes
+2026/03/14-14:17:30.744 df8 Generated table #202@1: 62151 keys, 2202039 bytes
+2026/03/14-14:17:30.855 df8 Generated table #203@1: 89037 keys, 2236400 bytes
+2026/03/14-14:17:30.866 df8 Generated table #204@1: 2925 keys, 173821 bytes
+2026/03/14-14:17:30.866 df8 Compacted 1@1 + 6@2 files => 13359531 bytes
+2026/03/14-14:17:30.867 df8 compacted to: files[ 0 0 8 0 0 0 0 ]
+2026/03/14-14:17:30.868 df8 Delete type=2 #189
+2026/03/14-14:17:30.868 df8 Delete type=2 #190
+2026/03/14-14:17:30.869 df8 Delete type=2 #191
+2026/03/14-14:17:30.869 df8 Delete type=2 #192
+2026/03/14-14:17:30.869 df8 Delete type=2 #193
+2026/03/14-14:17:30.869 df8 Delete type=2 #194
+2026/03/14-14:17:30.869 df8 Delete type=2 #197
+2026/03/14-14:17:59.537 df8 Level-0 table #206: started
+2026/03/14-14:17:59.581 df8 Level-0 table #206: 1099595 bytes OK
+2026/03/14-14:17:59.583 df8 Delete type=0 #196
+2026/03/14-14:17:59.795 df8 Compacting 1@1 + 7@2 files
+2026/03/14-14:17:59.909 df8 Generated table #207@1: 61333 keys, 2226407 bytes
+2026/03/14-14:17:59.977 df8 Generated table #208@1: 17443 keys, 2168834 bytes
+2026/03/14-14:18:00.024 df8 Generated table #209@1: 3318 keys, 2142770 bytes
+2026/03/14-14:18:00.107 df8 Generated table #210@1: 24067 keys, 2204120 bytes
+2026/03/14-14:18:00.196 df8 Generated table #211@1: 65223 keys, 2206006 bytes
+2026/03/14-14:18:00.313 df8 Generated table #212@1: 87338 keys, 2234857 bytes
+2026/03/14-14:18:00.321 df8 Generated table #213@1: 1540 keys, 103906 bytes
+2026/03/14-14:18:00.321 df8 Compacted 1@1 + 7@2 files => 13286900 bytes
+2026/03/14-14:18:00.322 df8 compacted to: files[ 0 0 8 0 0 0 0 ]
+2026/03/14-14:18:18.990 df8 Level-0 table #215: started
+2026/03/14-14:18:19.036 df8 Level-0 table #215: 1134152 bytes OK
+2026/03/14-14:18:19.040 df8 Delete type=2 #198
+2026/03/14-14:18:19.040 df8 Delete type=2 #199
+2026/03/14-14:18:19.040 df8 Delete type=2 #200
+2026/03/14-14:18:19.040 df8 Delete type=2 #201
+2026/03/14-14:18:19.041 df8 Delete type=2 #202
+2026/03/14-14:18:19.041 df8 Delete type=2 #203
+2026/03/14-14:18:19.041 df8 Delete type=2 #204
+2026/03/14-14:18:19.041 df8 Delete type=0 #205
+2026/03/14-14:18:19.041 df8 Delete type=2 #206
+2026/03/14-14:18:24.637 256c Compacting 1@1 + 6@2 files
+2026/03/14-14:18:24.743 256c Generated table #216@1: 62119 keys, 2228157 bytes
+2026/03/14-14:18:24.816 256c Generated table #217@1: 16085 keys, 2162192 bytes
+2026/03/14-14:18:24.863 256c Generated table #218@1: 3790 keys, 2144966 bytes
+2026/03/14-14:18:24.940 256c Generated table #219@1: 23930 keys, 2203442 bytes
+2026/03/14-14:18:25.051 256c Generated table #220@1: 65455 keys, 2206041 bytes
+2026/03/14-14:18:25.163 256c Generated table #221@1: 87131 keys, 2231079 bytes
+2026/03/14-14:18:25.163 256c Compacted 1@1 + 6@2 files => 13175877 bytes
+2026/03/14-14:18:25.164 256c compacted to: files[ 0 0 8 0 0 0 0 ]
+2026/03/14-14:18:25.165 256c Delete type=2 #207
+2026/03/14-14:18:25.165 256c Delete type=2 #208
+2026/03/14-14:18:25.166 256c Delete type=2 #209
+2026/03/14-14:18:25.166 256c Delete type=2 #210
+2026/03/14-14:18:25.166 256c Delete type=2 #211
+2026/03/14-14:18:25.166 256c Delete type=2 #212
+2026/03/14-14:18:25.166 256c Delete type=2 #215
+2026/03/14-14:19:07.393 df8 Level-0 table #223: started
+2026/03/14-14:19:07.436 df8 Level-0 table #223: 1164318 bytes OK
+2026/03/14-14:19:07.438 df8 Delete type=0 #214
+2026/03/14-14:19:07.447 df8 Compacting 1@1 + 8@2 files
+2026/03/14-14:19:07.568 df8 Generated table #224@1: 61390 keys, 2226054 bytes
+2026/03/14-14:19:07.634 df8 Generated table #225@1: 19029 keys, 2172286 bytes
+2026/03/14-14:19:07.673 df8 Generated table #226@1: 2031 keys, 2140660 bytes
+2026/03/14-14:19:07.762 df8 Generated table #227@1: 25902 keys, 2209542 bytes
+2026/03/14-14:19:07.860 df8 Generated table #228@1: 60579 keys, 2200357 bytes
+2026/03/14-14:19:07.980 df8 Generated table #229@1: 90667 keys, 2238882 bytes
+2026/03/14-14:19:07.994 df8 Generated table #230@1: 3906 keys, 245405 bytes
+2026/03/14-14:19:07.995 df8 Compacted 1@1 + 8@2 files => 13433186 bytes
+2026/03/14-14:19:07.996 df8 compacted to: files[ 0 0 7 0 0 0 0 ]
+2026/03/14-14:19:07.996 df8 Delete type=2 #195
+2026/03/14-14:19:07.997 df8 Delete type=2 #213
+2026/03/14-14:19:07.997 df8 Delete type=2 #216
+2026/03/14-14:19:07.997 df8 Delete type=2 #217
+2026/03/14-14:19:07.997 df8 Delete type=2 #218
+2026/03/14-14:19:07.997 df8 Delete type=2 #219
+2026/03/14-14:19:07.997 df8 Delete type=2 #220
+2026/03/14-14:19:07.997 df8 Delete type=2 #221
+2026/03/14-14:19:07.997 df8 Delete type=2 #223
+2026/03/14-14:27:28.211 df8 Level-0 table #232: started
+2026/03/14-14:27:28.255 df8 Level-0 table #232: 1189634 bytes OK
+2026/03/14-14:27:28.258 df8 Delete type=0 #222
+2026/03/14-14:29:02.480 256c Compacting 1@1 + 7@2 files
+2026/03/14-14:29:02.593 256c Generated table #233@1: 62555 keys, 2229258 bytes
+2026/03/14-14:29:02.659 256c Generated table #234@1: 18853 keys, 2174033 bytes
+2026/03/14-14:29:02.697 256c Generated table #235@1: 2032 keys, 2140869 bytes
+2026/03/14-14:29:02.784 256c Generated table #236@1: 26080 keys, 2209041 bytes
+2026/03/14-14:29:02.879 256c Generated table #237@1: 58373 keys, 2195971 bytes
+2026/03/14-14:29:03.004 256c Generated table #238@1: 91106 keys, 2238058 bytes
+2026/03/14-14:29:03.073 256c Generated table #239@1: 8689 keys, 388675 bytes
+2026/03/14-14:29:03.073 256c Compacted 1@1 + 7@2 files => 13575905 bytes
+2026/03/14-14:29:03.074 256c compacted to: files[ 0 0 7 0 0 0 0 ]
+2026/03/14-14:43:52.846 df8 Level-0 table #241: started
+2026/03/14-14:43:52.913 df8 Level-0 table #241: 1237924 bytes OK
+2026/03/14-14:43:52.915 df8 Delete type=2 #224
+2026/03/14-14:43:52.915 df8 Delete type=2 #225
+2026/03/14-14:43:52.915 df8 Delete type=2 #226
+2026/03/14-14:43:52.916 df8 Delete type=2 #227
+2026/03/14-14:43:52.916 df8 Delete type=2 #228
+2026/03/14-14:43:52.916 df8 Delete type=2 #229
+2026/03/14-14:43:52.916 df8 Delete type=2 #230
+2026/03/14-14:43:52.916 df8 Delete type=0 #231
+2026/03/14-14:43:52.916 df8 Delete type=2 #232
+2026/03/14-14:45:15.914 df8 Compacting 1@1 + 7@2 files
+2026/03/14-14:45:16.038 df8 Generated table #242@1: 64794 keys, 2233454 bytes
+2026/03/14-14:45:16.108 df8 Generated table #243@1: 19917 keys, 2168714 bytes
+2026/03/14-14:45:16.151 df8 Generated table #244@1: 1687 keys, 2139032 bytes
+2026/03/14-14:45:16.239 df8 Generated table #245@1: 26539 keys, 2214789 bytes
+2026/03/14-14:45:16.346 df8 Generated table #246@1: 50797 keys, 2187304 bytes
+2026/03/14-14:45:16.479 df8 Generated table #247@1: 90929 keys, 2239574 bytes
+2026/03/14-14:45:16.514 df8 Generated table #248@1: 21342 keys, 708740 bytes
+2026/03/14-14:45:16.514 df8 Compacted 1@1 + 7@2 files => 13891607 bytes
+2026/03/14-14:45:16.515 df8 compacted to: files[ 0 0 7 0 0 0 0 ]
+2026/03/14-14:45:16.516 df8 Delete type=2 #233
+2026/03/14-14:45:16.516 df8 Delete type=2 #234
+2026/03/14-14:45:16.516 df8 Delete type=2 #235
+2026/03/14-14:45:16.516 df8 Delete type=2 #236
+2026/03/14-14:45:16.516 df8 Delete type=2 #237
+2026/03/14-14:45:16.516 df8 Delete type=2 #238
+2026/03/14-14:45:16.516 df8 Delete type=2 #239
+2026/03/14-14:45:16.516 df8 Delete type=2 #241
+2026/03/14-15:01:36.516 256c Level-0 table #250: started
+2026/03/14-15:01:36.572 256c Level-0 table #250: 1231692 bytes OK
+2026/03/14-15:01:36.576 256c Delete type=0 #240
+2026/03/14-15:01:36.803 df8 Compacting 1@1 + 7@2 files
+2026/03/14-15:01:36.896 df8 Generated table #251@1: 67379 keys, 2234850 bytes
+2026/03/14-15:01:36.969 df8 Generated table #252@1: 20967 keys, 2176600 bytes
+2026/03/14-15:01:37.007 df8 Generated table #253@1: 1554 keys, 2137596 bytes
+2026/03/14-15:01:37.099 df8 Generated table #254@1: 27010 keys, 2217145 bytes
+2026/03/14-15:01:37.183 df8 Generated table #255@1: 41817 keys, 2174430 bytes
+2026/03/14-15:01:37.273 df8 Generated table #256@1: 90782 keys, 2238309 bytes
+2026/03/14-15:01:37.324 df8 Generated table #257@1: 35718 keys, 1071123 bytes
+2026/03/14-15:01:37.324 df8 Compacted 1@1 + 7@2 files => 14250053 bytes
+2026/03/14-15:01:37.325 df8 compacted to: files[ 0 0 7 0 0 0 0 ]
+2026/03/14-15:01:37.326 df8 Delete type=2 #242
+2026/03/14-15:01:37.326 df8 Delete type=2 #243
+2026/03/14-15:01:37.326 df8 Delete type=2 #244
+2026/03/14-15:01:37.326 df8 Delete type=2 #245
+2026/03/14-15:01:37.326 df8 Delete type=2 #246
+2026/03/14-15:01:37.326 df8 Delete type=2 #247
+2026/03/14-15:01:37.326 df8 Delete type=2 #248
+2026/03/14-15:01:37.326 df8 Delete type=2 #250
+2026/03/14-15:17:33.034 df8 Level-0 table #259: started
+2026/03/14-15:17:33.079 df8 Level-0 table #259: 1286867 bytes OK
+2026/03/14-15:17:33.082 df8 Delete type=0 #249
+2026/03/14-15:17:33.517 df8 Compacting 1@1 + 7@2 files
+2026/03/14-15:17:33.610 df8 Generated table #260@1: 69882 keys, 2238031 bytes
+2026/03/14-15:17:33.682 df8 Generated table #261@1: 21716 keys, 2170457 bytes
+2026/03/14-15:17:33.718 df8 Generated table #262@1: 1455 keys, 2142511 bytes
+2026/03/14-15:17:33.809 df8 Generated table #263@1: 27155 keys, 2219448 bytes
+2026/03/14-15:17:33.880 df8 Generated table #264@1: 33321 keys, 2163822 bytes
+2026/03/14-15:17:33.988 df8 Generated table #265@1: 90811 keys, 2239414 bytes
+2026/03/14-15:17:34.051 df8 Generated table #266@1: 48165 keys, 1388720 bytes
+2026/03/14-15:17:34.051 df8 Compacted 1@1 + 7@2 files => 14562403 bytes
+2026/03/14-15:17:34.053 df8 compacted to: files[ 0 0 7 0 0 0 0 ]
+2026/03/14-15:17:34.053 df8 Delete type=2 #251
+2026/03/14-15:17:34.053 df8 Delete type=2 #252
+2026/03/14-15:17:34.053 df8 Delete type=2 #253
+2026/03/14-15:17:34.053 df8 Delete type=2 #254
+2026/03/14-15:17:34.054 df8 Delete type=2 #255
+2026/03/14-15:17:34.054 df8 Delete type=2 #256
+2026/03/14-15:17:34.054 df8 Delete type=2 #257
+2026/03/14-15:17:34.054 df8 Delete type=2 #259
+2026/03/14-16:13:00.571 df8 Level-0 table #268: started
+2026/03/14-16:13:00.614 df8 Level-0 table #268: 1279781 bytes OK
+2026/03/14-16:13:00.617 df8 Delete type=0 #258
+2026/03/14-16:13:12.484 df8 Compacting 1@1 + 7@2 files
+2026/03/14-16:13:12.578 df8 Generated table #269@1: 71884 keys, 2239279 bytes
+2026/03/14-16:13:12.650 df8 Generated table #270@1: 23406 keys, 2175651 bytes
+2026/03/14-16:13:12.689 df8 Generated table #271@1: 1510 keys, 2142615 bytes
+2026/03/14-16:13:12.782 df8 Generated table #272@1: 26563 keys, 2219569 bytes
+2026/03/14-16:13:12.846 df8 Generated table #273@1: 25437 keys, 2153439 bytes
+2026/03/14-16:13:12.971 df8 Generated table #274@1: 90990 keys, 2240198 bytes
+2026/03/14-16:13:13.059 df8 Generated table #275@1: 59770 keys, 1676093 bytes
+2026/03/14-16:13:13.060 df8 Compacted 1@1 + 7@2 files => 14846844 bytes
+2026/03/14-16:13:13.061 df8 compacted to: files[ 0 0 7 0 0 0 0 ]
+2026/03/14-16:13:13.061 df8 Delete type=2 #260
+2026/03/14-16:13:13.061 df8 Delete type=2 #261
+2026/03/14-16:13:13.061 df8 Delete type=2 #262
+2026/03/14-16:13:13.061 df8 Delete type=2 #263
+2026/03/14-16:13:13.061 df8 Delete type=2 #264
+2026/03/14-16:13:13.061 df8 Delete type=2 #265
+2026/03/14-16:13:13.061 df8 Delete type=2 #266
+2026/03/14-16:13:13.061 df8 Delete type=2 #268

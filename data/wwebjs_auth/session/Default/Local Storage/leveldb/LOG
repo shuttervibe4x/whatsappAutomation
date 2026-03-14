@@ -1,0 +1,18 @@
+2026/03/14-14:15:12.838 5a0c Reusing MANIFEST C:\Users\vishw\Desktop\Projects-learnings\whatsapp-automation\data\wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/14-14:15:12.881 5a0c Recovering log #12
+2026/03/14-14:15:12.888 5a0c Reusing old log C:\Users\vishw\Desktop\Projects-learnings\whatsapp-automation\data\wwebjs_auth\session\Default\Local Storage\leveldb/000012.log 
+2026/03/14-14:18:20.009 36bc Level-0 table #15: started
+2026/03/14-14:18:20.020 36bc Level-0 table #15: 13106 bytes OK
+2026/03/14-14:18:20.024 36bc Delete type=0 #12
+2026/03/14-15:16:19.498 36bc Level-0 table #17: started
+2026/03/14-15:16:19.508 36bc Level-0 table #17: 13240 bytes OK
+2026/03/14-15:16:19.512 36bc Delete type=0 #14
+2026/03/14-15:16:19.513 36bc Compacting 4@0 + 1@1 files
+2026/03/14-15:16:19.522 36bc Generated table #18@0: 135 keys, 10644 bytes
+2026/03/14-15:16:19.522 36bc Compacted 4@0 + 1@1 files => 10644 bytes
+2026/03/14-15:16:19.523 36bc compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/14-15:16:19.524 36bc Delete type=2 #7
+2026/03/14-15:16:19.524 36bc Delete type=2 #9
+2026/03/14-15:16:19.524 36bc Delete type=2 #11
+2026/03/14-15:16:19.524 36bc Delete type=2 #15
+2026/03/14-15:16:19.524 36bc Delete type=2 #17
